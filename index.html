@@ -3,67 +3,84 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Royal Faith Army Ministries | Enugu</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Royal Faith Army Ministries</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0f0a2e">
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
-body{background:#0f0a2e;color:white}
-header{background:#1a0f4d;padding:18px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0}
-.logo{font-weight:900;font-size:20px;color:#ffd700}
-.logo span{color:white}
-nav a{color:white;text-decoration:none;margin-left:16px;font-weight:bold;font-size:14px}
-.hero{background:linear-gradient(rgba(15,10,46,.85),rgba(15,10,46,.85)),url('https://images.unsplash.com/photo-1438032005730-c779502df39b?w=1200');background-size:cover;background-position:center;text-align:center;padding:90px 20px}
-.hero h1{font-size:42px;line-height:1.1;color:#ffd700}
-.hero p{font-size:18px;margin:18px 0 28px;opacity:.9}
-.btn{background:#ffd700;color:#1a0f4d;padding:14px 28px;border-radius:30px;text-decoration:none;font-weight:900;display:inline-block}
-.section{padding:50px 20px;max-width:900px;margin:auto;text-align:center}
-.section h2{color:#ffd700;font-size:30px;margin-bottom:15px}
-.card{background:white;color:#222;border-radius:16px;padding:24px;margin:14px 0;text-align:left}
-.card h3{color:#1a0f4d;margin-bottom:8px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-@media(max-width:600px){.grid{grid-template-columns:1fr}.hero h1{font-size:32px}nav{display:none}}
-.pastor{background:#ffd700;color:#1a0f4d;border-radius:18px;padding:30px 20px}
-footer{background:#08061a;text-align:center;padding:25px;font-size:14px;opacity:.8}
+body{background:#f7f5f0;padding-bottom:90px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:16px}
+.logo{font-weight:900;font-size:18px;color:#0f0a2e;line-height:1.1}
+.logo span{color:#b89a2a;font-size:12px;font-weight:700}
+.bell{font-size:22px;background:#fff;width:42px;height:42px;border-radius:50%;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px #ddd}
+.search{margin:0 16px;background:#fff;display:flex;align-items:center;padding:12px 14px;border-radius:30px;box-shadow:0 2px 10px #eee}
+.search input{border:none;outline:none;width:100%;margin-left:8px;font-size:14px}
+.hero{margin:16px;background:linear-gradient(135deg,#0f0a2e,#2a1a5e);color:#fff;border-radius:20px;padding:20px;display:flex;justify-content:space-between;align-items:center}
+.hero h2{font-size:26px;line-height:1.1}
+.hero h2 span{color:#FFD700}
+.hero p{font-size:12px;opacity:.8;margin:8px 0 14px}
+.hero button{background:#FFD700;border:none;padding:10px 18px;border-radius:20px;font-weight:900;color:#0f0a2e}
+.hero-img{font-size:60px}
+.cats{display:flex;justify-content:space-between;padding:0 16px;gap:6px;overflow-x:auto}
+.cat{text-align:center;min-width:56px}
+.cat div{width:56px;height:56px;background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:24px;box-shadow:0 2px 8px #eee;margin:0 auto 6px}
+.cat.active div{background:#0f0a2e}
+.cat p{font-size:11px;font-weight:700}
+.section{padding:18px 16px 8px;display:flex;justify-content:space-between;align-items:center}
+.section h3{font-size:17px}
+.section a{font-size:12px;color:#b89a2a;text-decoration:none;font-weight:700}
+.cards{display:flex;gap:12px;padding:0 16px;overflow-x:auto}
+.card{min-width:150px;background:#fff;border-radius:16px;overflow:hidden;box-shadow:0 3px 12px #eee}
+.card-img{height:90px;display:flex;align-items:center;justify-content:center;font-size:40px}
+.card-body{padding:10px}
+.card-body b{font-size:13px}
+.card-body p{font-size:11px;color:#888;margin:3px 0 8px}
+.card-body button{width:100%;background:#0f0a2e;color:#FFD700;border:none;padding:8px;border-radius:20px;font-weight:700;font-size:12px}
+.banner{margin:16px;background:#FFD700;border-radius:16px;padding:16px;display:flex;justify-content:space-between;align-items:center}
+.banner b{font-size:16px;color:#0f0a2e}
+.banner p{font-size:12px}
+.banner button{background:#0f0a2e;color:#fff;border:none;padding:9px 14px;border-radius:20px;font-weight:700}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:10px 0 18px;box-shadow:0 -2px 15px #eee;z-index:999}
+.nav div{text-align:center;font-size:11px;color:#999}
+.nav div.active{color:#0f0a2e;font-weight:900}
+.nav div span{font-size:22px;display:block}
+#installBtn{display:none;position:fixed;bottom:85px;left:50%;transform:translateX(-50%);background:#FFD700;color:#0f0a2e;padding:12px 20px;border:none;border-radius:30px;font-weight:900;z-index:1000;box-shadow:0 5px 20px rgba(0,0,0,.3);white-space:nowrap}
 </style>
 </head>
 <body>
-<header><div class="logo">ROYAL FAITH <span>ARMY MINISTRIES</span></div><nav><a href="#about">About</a><a href="#services">Services</a><a href="#visit">Visit Us</a></nav></header>
-
-<div class="hero">
-<h1>RAISING AN ARMY<br>OF FAITH</h1>
-<p>Welcome to Royal Faith Army Ministries, Enugu.<br>Where faith is built, destinies are discovered, and lives are transformed by God's Word.</p>
-<a class="btn" href="#visit">Plan Your Visit →</a>
+<div class="top"><div class="logo">Royal Faith<br><span>ARMY MINISTRIES</span></div><div class="bell">🔔</div></div>
+<div class="search">🔍 <input placeholder="Search sermons, events, prayers..."></div>
+<div class="hero"><div><h2>Good Faith,<br><span>Good Life</span></h2><p>Join us this Sunday in Enugu</p><button onclick="alert('Welcome to Royal Faith! Service: Sundays 9AM')">JOIN US →</button></div><div class="hero-img">⛪</div></div>
+<div class="cats">
+<div class="cat active"><div>📖</div><p>Sermons</p></div>
+<div class="cat"><div>🙏</div><p>Prayer</p></div>
+<div class="cat"><div>💛</div><p>Giving</p></div>
+<div class="cat"><div>📅</div><p>Events</p></div>
+<div class="cat"><div>✝️</div><p>Bible</p></div>
+<div class="cat"><div>👥</div><p>Ministry</p></div>
 </div>
-
-<div class="section" id="about">
-<h2>About The Ministry</h2>
-<p>Royal Faith Army Ministries is a vibrant, Bible-believing church in Enugu, Nigeria. We are called to raise believers who walk in faith, power, and purpose — an army for the Kingdom.</p>
-<div class="grid">
-<div class="card"><h3>🙏 Our Mission</h3><p>To win souls, disciple believers, and release them to impact their generation.</p></div>
-<div class="card"><h3>👑 Our Vision</h3><p>To raise a royal army of faith-filled believers transforming Enugu and the nations.</p></div>
+<div class="section"><h3>Popular Sermons</h3><a href="#">See all →</a></div>
+<div class="cards">
+<div class="card"><div class="card-img" style="background:#ffe9a8">🔥</div><div class="card-body"><b>Faith That Moves Mountains</b><p>Pastor • 45 mins</p><button>▶ WATCH NOW</button></div></div>
+<div class="card"><div class="card-img" style="background:#d9e8ff">👑</div><div class="card-body"><b>Called To Be Royal</b><p>Pastor • 38 mins</p><button>▶ WATCH NOW</button></div></div>
+<div class="card"><div class="card-img" style="background:#ffd6d6">🕊️</div><div class="card-body"><b>Walking In Grace</b><p>Pastor • 52 mins</p><button>▶ WATCH NOW</button></div></div>
 </div>
+<div class="banner"><div><b>Community Outreach</b><p>Join us to bless Enugu</p></div><button>JOIN →</button></div>
+<button id="installBtn">📲 INSTALL ROYAL FAITH APP</button>
+<div class="nav">
+<div class="active"><span>🏠</span>Home</div>
+<div><span>📖</span>Sermons</div>
+<div><span>💛</span>Give</div>
+<div><span>📅</span>Events</div>
+<div><span>👤</span>Profile</div>
 </div>
-
-<div class="section pastor">
-<h2>Meet Our Pastor</h2>
-<p style="font-size:20px;font-weight:900;margin:10px 0">Pastor of Royal Faith Army Ministries</p>
-<p>A servant of God passionate about the Word, prayer, and raising the next generation of kingdom leaders. Come and experience the love of God.</p>
-</div>
-
-<div class="section" id="services">
-<h2>Service Times</h2>
-<div class="card"><h3>🔥 Sunday Celebration Service</h3><p><b>Every Sunday | 8:30 AM</b><br>Worship, Word & Impartation. Come with your family!</p></div>
-<div class="card"><h3>📖 Midweek Bible Study</h3><p><b>Wednesday | 5:30 PM</b><br>Deep dive into the Word of God.</p></div>
-<div class="card"><h3>🙌 Prayer & Fasting</h3><p><b>Friday | 5:00 PM</b><br>Power-packed prayer meeting.</p></div>
-</div>
-
-<div class="section" id="visit" style="background:#1a0f4d;border-radius:20px">
-<h2>Visit Us This Sunday</h2>
-<p style="margin-bottom:20px">Royal Faith Army Ministries<br>Enugu, Enugu State, Nigeria</p>
-<a class="btn" href="https://wa.me/2340000000000">Chat On WhatsApp</a>
-<p style="margin-top:18px;font-size:14px;opacity:.8">Replace the WhatsApp number with your real church number.</p>
-</div>
-
-<footer>© 2026 Royal Faith Army Ministries, Enugu. All Rights Reserved.<br>Built with Faith.</footer>
+<script>
+if('serviceWorker' in navigator){ navigator.serviceWorker.register('/sw.js') }
+let deferredPrompt;
+const btn=document.getElementById('installBtn');
+window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;btn.style.display='block'});
+btn.addEventListener('click',async()=>{if(deferredPrompt){deferredPrompt.prompt();const r=await deferredPrompt.userChoice;if(r.outcome==='accepted')btn.style.display='none';deferredPrompt=null;}});
+</script>
 </body>
-  </html>
+</html>
